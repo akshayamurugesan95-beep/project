@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+.container {
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+}
+.form-section,
+.blog-section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+textarea {
+    height: 120px;
+}
+button {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding:20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover {
+    background-color: #555;
+}
+.post {
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+}
+.post h3 {
+    margin: 0;
+}
+.delete-btn {
+    background-color: red;
+    margin-top: 10px;
+}
